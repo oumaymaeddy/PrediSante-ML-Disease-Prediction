@@ -1,0 +1,125 @@
+{
+  "cardiovascular": [
+    {
+      "description": "Healthy Adult",
+      "data": {
+        "age": 35,
+        "systolicBP": 118,
+        "diastolicBP": 75,
+        "cholesterol": 175,
+        "heartRate": 72,
+        "diabetic": false,
+        "smoker": false
+      },
+      "expectedRisk": "Low"
+    },
+    {
+      "description": "High Risk - Elderly with Multiple Risk Factors",
+      "data": {
+        "age": 68,
+        "systolicBP": 165,
+        "diastolicBP": 95,
+        "cholesterol": 245,
+        "heartRate": 88,
+        "diabetic": true,
+        "smoker": true
+      },
+      "expectedRisk": "High"
+    },
+    {
+      "description": "Moderate Risk - Middle Age with Some Risk Factors",
+      "data": {
+        "age": 52,
+        "systolicBP": 142,
+        "diastolicBP": 88,
+        "cholesterol": 210,
+        "heartRate": 76,
+        "diabetic": false,
+        "smoker": true
+      },
+      "expectedRisk": "Moderate"
+    }
+  ],
+  "diabetes": [
+    {
+      "description": "Low Risk - Young Adult",
+      "data": {
+        "age": 28,
+        "bmi": 22.5,
+        "glucoseLevel": 85,
+        "bloodPressure": 118,
+        "insulin": 15,
+        "pregnancies": 0,
+        "familyHistory": false
+      },
+      "expectedRisk": "Low"
+    },
+    {
+      "description": "High Risk - Multiple Risk Factors",
+      "data": {
+        "age": 55,
+        "bmi": 34.5,
+        "glucoseLevel": 185,
+        "bloodPressure": 142,
+        "insulin": 68,
+        "pregnancies": 0,
+        "familyHistory": true
+      },
+      "expectedRisk": "High"
+    },
+    {
+      "description": "Moderate Risk - Pre-diabetic Indicators",
+      "data": {
+        "age": 45,
+        "bmi": 29.8,
+        "glucoseLevel": 145,
+        "bloodPressure": 128,
+        "insulin": 45,
+        "pregnancies": 2,
+        "familyHistory": false
+      },
+      "expectedRisk": "Moderate"
+    }
+  ],
+  "parkinsons": [
+    {
+      "description": "Low Risk - Healthy Adult",
+      "data": {
+        "age": 45,
+        "tremor": 0,
+        "handMovement": 0,
+        "balance": 0,
+        "speechDifficulty": 0,
+        "rigidity": 0,
+        "familyHistory": false
+      },
+      "expectedRisk": "Low"
+    },
+    {
+      "description": "High Risk - Multiple Symptoms",
+      "data": {
+        "age": 72,
+        "tremor": 3,
+        "handMovement": 3,
+        "balance": 2,
+        "speechDifficulty": 2,
+        "rigidity": 3,
+        "familyHistory": true
+      },
+      "expectedRisk": "High"
+    },
+    {
+      "description": "Moderate Risk - Early Signs",
+      "data": {
+        "age": 62,
+        "tremor": 2,
+        "handMovement": 1,
+        "balance": 1,
+        "speechDifficulty": 1,
+        "rigidity": 2,
+        "familyHistory": true
+      },
+      "expectedRisk": "Moderate" 
+    }
+  ]
+}
