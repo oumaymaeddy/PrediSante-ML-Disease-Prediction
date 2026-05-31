@@ -66,3 +66,23 @@ npm run dev
 App runs at: `http://localhost:5173`
 
 ## 🏗️ Architecture
+
+React Frontend (Vite + TypeScript)
+│
+├── Firebase Auth (Authentication)
+├── Firestore (User data + History)
+└── ML Models (scikit-learn → joblib → TensorFlow.js)
+## 🎯 How It Works
+
+1. User logs in via Firebase Authentication
+2. Creates a health profile
+3. Selects a disease to predict
+4. Fills in clinical parameters (age, blood pressure, cholesterol, etc.)
+5. ML model returns a risk prediction with recommendations
+6. Result saved to prediction history
+
+## 👩‍💻 Author
+
+**Oumayma Oumouhou**
+GitHub: [@oumaymaeddy](https://github.com/oumaymaeddy)
+LinkedIn: [linkedin.com/in/oumayma-oumouhou](https://linkedin.com/in/oumayma-oumouhou)
